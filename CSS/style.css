@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 1000px;
+}
+/* style header*/
+.header {
+    width: 80%;
+    height: 50px;
+    background-color: rgb(249, 244, 234);
+    border-radius: 8px;
+    position: fixed;
+    top: 10;
+    z-index: 20;
+    margin-left: 10%;
+}
+
+.logo {
+    width: 100px;
+    height: 50px;
+    margin-left: 20px;
+    float: left;
+}
+
+.list1 {
+    list-style: none;
+    float: right;
+    margin-right: 20px;
+    margin-top: 15px;
+}
+
+.list1 li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.list1 li a {
+    color: black;
+    text-decoration: none;
+}
+
+.list1 li a:hover {
+    color: blue;
+}
+/* style title our pricing*/
+.title {
+    margin: 85px 600px 25px 640px;
+}
+
+.title0 {
+    color: blue;
+    display: inline;
+    font-size: 45px;
+}
+
+.title1 {
+    color: orange;
+    display: inline;
+    font-size: 45px;
+}
+/* style divs of pricing*/
+.parent {
+    overflow: auto;
+}
+/* style div Basic */
+.div1 {
+    width: 18%;
+    height: 460px;
+    background-color: rgb(249, 244, 234);
+    border-radius: 20px;
+    margin: 0px 15px 100px 165px;
+    float: left;
+}
+
+.title2 {
+    text-align: center;
+    padding-top: 10px;
+    color: black;
+    font-size: 22px;
+}
+
+.div2 {
+    margin: 12px 85px;
+}
+
+.price1 {
+    color: blue;
+    font-size: 25px;
+    display: inline;
+}
+
+.time1 {
+    color: black;
+    font-size: 10px;
+    display: inline;
+
+}
+
+.img1 {
+    width: 100%;
+    height: 180px;
+}
+
+.p1 {
+    padding: 20px;
+    opacity: 0.6;
+}
+
+.but1 {
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 70px;
+}
+
+.but1:hover {
+    border: 2px solid blue;
+    background-color: rgb(249, 244, 234);
+    color: blue;
+}
+/* style div Standard */
+.div3 {
+    width: 18%;
+    height: 460px;
+    background-color: rgb(249, 244, 234);
+    border-radius: 20px;
+    margin: 0px 15px 100px 15px;
+    float: left;
+}
+
+.title3 {
+    text-align: center;
+    padding-top: 10px;
+    color: black;
+    font-size: 22px;
+}
+
+.div4 {
+    margin: 12px 85px;
+}
+
+.price2 {
+    color: blue;
+    font-size: 25px;
+    display: inline;
+}
+
+.time2 {
+    color: black;
+    font-size: 10px;
+    display: inline;
+
+}
+
+.img2 {
+    width: 100%;
+    height: 180px;
+}
+
+.p2 {
+    padding: 20px;
+    opacity: 0.6;
+}
+
+.but2 {
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: orange;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 70px;
+}
+
+.but2:hover {
+    border: 2px solid orange;
+    background-color: rgb(249, 244, 234);
+    color: orange;
+}
+/* style div Premium */
+.div5 {
+    width: 18%;
+    height: 460px;
+    background-color: rgb(249, 244, 234);
+    border-radius: 20px;
+    margin: 0px 15px 100px 15px;
+    float: left;
+}
+
+.title4 {
+    text-align: center;
+    padding-top: 10px;
+    color: black;
+    font-size: 22px;
+}
+
+.div6 {
+    margin: 12px 85px;
+}
+
+.price3 {
+    color: blue;
+    font-size: 25px;
+    display: inline;
+}
+
+.time3 {
+    color: black;
+    font-size: 10px;
+    display: inline;
+
+}
+
+.img3 {
+    width: 100%;
+    height: 180px;
+}
+
+.p3 {
+    padding: 20px;
+    opacity: 0.6;
+}
+
+.but3 {
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: green;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 70px;
+}
+
+.but3:hover {
+    border: 2px solid green;
+    background-color: rgb(249, 244, 234);
+    color: green;
+}
+/* style div Platinum */
+.div7 {
+    width: 18%;
+    height: 460px;
+    background-color: rgb(249, 244, 234);
+    border-radius: 20px;
+    margin: 0px 15px 100px 15px;
+    float: left;
+}
+
+.title5 {
+    text-align: center;
+    padding-top: 10px;
+    color: black;
+    font-size: 22px;
+}
+
+.div8 {
+    margin: 12px 85px;
+}
+
+.price4 {
+    color: blue;
+    font-size: 25px;
+    display: inline;
+}
+
+.time4 {
+    color: black;
+    font-size: 10px;
+    display: inline;
+
+}
+
+.img4 {
+    width: 100%;
+    height: 180px;
+}
+
+.p4 {
+    padding: 20px;
+    opacity: 0.6;
+}
+
+.but4 {
+    width: 130px;
+    height: 45px;
+    color: white;
+    background-color: red;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-left: 70px;
+}
+
+.but4:hover {
+    border: 2px solid red;
+    background-color: rgb(249, 244, 234);
+    color: red;
+}
